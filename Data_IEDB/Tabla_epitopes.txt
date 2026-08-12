@@ -1,0 +1,327 @@
+Name	Starting Position	Ending Position	Antigen Name	Gene
+AENAGNDAC	91	99	Replication and transcription activator	BRLF1
+ALAIPQCRL	525	533	Epstein-Barr nuclear antigen 1	EBNA1
+ALWNLHGQA	96	104	Latent membrane protein 1	LMP1
+APENAYQAY	81	89	Lytic switch protein BZLF1	BZLF1
+APGWLIWTY	190	198	Envelope glycoprotein B	BALF4
+APRQWPMPL	620	628	Epstein-Barr nuclear antigen 4	EBNA3B
+ARYAYYLQF	418	426	Major DNA-binding protein	BALF2
+ATIGTAMYK	134	142	Replication and transcription activator	BRLF1
+ATLNICNFW	71	79	Replication and transcription activator	BRLF1
+AVLLHEESM	488	496	Epstein-Barr nuclear antigen 4	EBNA3B
+AYAEATSSL	880	888	Major DNA-binding protein	BALF2
+AYRRRWRRL	234	242	Latent membrane protein 2	LMP2
+AYSSWMYSY	176	184	Epstein-Barr nuclear antigen 3	EBNA3A
+CLGGLITMV			Latent membrane protein 2	LMP2
+CLGGLLTMV	426	434	Latent membrane protein 2	LMP2
+CYDHAQTHL	20	28	DNA polymerase processivity factor BMRF1	BMRF1
+CYENDNPGL	636	644	Major DNA-binding protein	BALF2
+DEVEFLGHY	417	425	mRNA export factor ICP27 homolog	BSLF2/BMLF1
+DYMAIHRSL	252	260	Epstein-Barr nuclear antigen 3	EBNA3A
+DYNFVKQLF	320	328	mRNA export factor ICP27 homolog	BSLF2/BMLF1
+EGGVGWRHW	163	171	Epstein-Barr nuclear antigen 6	EBNA3C
+FLDKGTYTL	276	284	Envelope glycoprotein B	BALF4
+FLRGRAYGI	193	201	Epstein-Barr nuclear antigen 3	EBNA3A
+FLRGRAYGL	325	333	Epstein-Barr nuclear antigen 3	EBNA3A
+FLYALALLL	237	245	Latent membrane protein 2	LMP2
+FMVFLQTHI	562	570	Epstein-Barr nuclear antigen 1	EBNA1
+FRKAQIQGL	343	351	Epstein-Barr nuclear antigen 6	EBNA3C
+FTYPVLEEM	197	205	Replication and transcription activator	BRLF1
+FYISLIQGL	846	854	Major DNA-binding protein	BALF2
+FYNIPPMPL	282	290	Epstein-Barr nuclear antigen 2	EBNA2
+FYPLATYPL	25	33	Major DNA-binding protein	BALF2
+FYRSLLTIL	618	626	Major DNA-binding protein	BALF2
+GLCTLVAML	259	267	mRNA export factor ICP27 homolog	BSLF2/BMLF1
+GQGGSPTAM	831	839	Epstein-Barr nuclear antigen 4	EBNA3B
+GYDVGHGPL	122	130	Epstein-Barr nuclear antigen 2	EBNA2
+HAMHISTGL	589	597	Replication and transcription activator	BRLF1
+HISTGLSIF	592	600	Replication and transcription activator	BRLF1
+HLAAQGMAY	318	326	Epstein-Barr nuclear antigen 3	EBNA3A
+HPVGEADYF	407	415	Epstein-Barr nuclear antigen 1	EBNA1
+HRCQAIRKK	149	157	Epstein-Barr nuclear antigen 4	EBNA3B
+HYQTLCTNF	655	663	Major DNA-binding protein	BALF2
+IALYLQQNW	156	164	Latent membrane protein 1	LMP1
+IEDPPFNSL	68	76	Latent membrane protein 2	LMP2
+IIIILIIFI	63	71	Latent membrane protein 1	LMP1
+ILIYNGWYA	106	114	Envelope glycoprotein B	BALF4
+IQAPSNRVM	123	131	Replication and transcription activator	BRLF1
+IVTDFSVIK	416	424	Epstein-Barr nuclear antigen 4	EBNA3B
+IYVLVMLVL	222	230	Latent membrane protein 2	LMP2
+KEHVIQNAF	335	343	Epstein-Barr nuclear antigen 6	EBNA3C
+KRPPIFIRR	246	254	Epstein-Barr nuclear antigen 3	EBNA3A
+LDFVRFMGV	285	293	Epstein-Barr nuclear antigen 6	EBNA3C
+LEKARGSTY	406	414	Epstein-Barr nuclear antigen 3	EBNA3A
+LLSAWILTA	315	323	Latent membrane protein 2	LMP2
+LLVDLLWLL	167	175	Latent membrane protein 1	LMP1
+LLWAARPRL	356	364	BARF0 protein (Fragment)	BARF0
+LLWTLVVLL	329	337	Latent membrane protein 2	LMP2
+LMIIPLINV	542	550	Envelope glycoprotein H	BXLF2
+LPCVLWPVL	44	52	Lytic switch protein BZLF1	BZLF1
+LPQGQLTAY	56	64	Lytic switch protein BZLF1	BZLF1
+LQHYREVAA	197	205	Lytic switch protein BZLF1	BZLF1
+LSIFDTSLF	597	605	Replication and transcription activator	BRLF1
+LSRLPFGMA	536	544	Epstein-Barr nuclear antigen 1	EBNA1
+LTAGFLIFL	453	461	Latent membrane protein 2	LMP2
+LYALALLLL	357	365	Latent membrane protein 2	LMP2
+LYTGLAQAL	217	225	Major DNA-binding protein	BALF2
+NAAEPEQPW	375	383	Replication and transcription activator	BRLF1
+NIAEGLRAL	480	488	Epstein-Barr nuclear antigen 1	EBNA1
+PYLFWLAAI	131	139	Latent membrane protein 2	LMP2
+QAKWRLQTL	158	166	Epstein-Barr nuclear antigen 3	EBNA3A
+QPRAPIRPI	881	889	Epstein-Barr nuclear antigen 6	EBNA3C
+QRSYVSGVL	242	250	Replication and transcription activator	BRLF1
+RKIYDLIEL			Epstein-Barr nuclear antigen 6	EBNA3C
+RLRAEAQVK	603	611	Epstein-Barr nuclear antigen 3	EBNA3A
+RPPIFIRRL	379	387	Epstein-Barr nuclear antigen 3	EBNA3A
+RPQKRPSCI	72	80	Epstein-Barr nuclear antigen 1	EBNA1
+RRIFDLIEL	258	266	Epstein-Barr nuclear antigen 6	EBNA3C
+RRIYDLIEL	79	87	Epstein-Barr nuclear antigen 6	EBNA3C
+RRLVVTLQC	3	11	Viral interleukin-10 homolog	BCRF1
+RRRKGWIPL	240	248	Glycoprotein BILF2	BILF2
+RRRWRRLTV	236	244	Latent membrane protein 2	LMP2
+RVRAYTYSK	148	156	Replication and transcription activator	BRLF1
+RYEDPDAPL	721	729	Epstein-Barr nuclear antigen 6	EBNA3C
+RYSIFFDYM	246	254	Epstein-Barr nuclear antigen 3	EBNA3A
+SENDRLRLL	209	217	Lytic switch protein BZLF1	BZLF1
+SLGGLLTMV	307	315	Latent membrane protein 2	LMP2
+SLREWLLRI	473	481	Epstein-Barr nuclear antigen leader protein	EBNALP
+SLVIVTTFV	225	233	Envelope glycoprotein H	BXLF2
+SRRTSRPNR	359	367	Replication and transcription activator	BRLF1
+SVRDRLARL	559	567	Epstein-Barr nuclear antigen 3	EBNA3A
+SYAAAQRKL	51	59	Latent membrane protein 2	LMP2
+SYKTLREFF	230	238	mRNA export factor ICP27 homolog	BSLF2/BMLF1
+SYVKQPLCL	347	355	mRNA export factor ICP27 homolog	BSLF2/BMLF1
+TLDYKPLSV	208	216	DNA polymerase processivity factor BMRF1	BMRF1
+TLFIGSHVV	420	428	Envelope glycoprotein H	BXLF2
+TLLVDLLWL	166	174	Latent membrane protein 1	LMP1
+TYGPVFMCL	419	427	Latent membrane protein 2	LMP2
+TYGPVFMSL	300	308	Latent membrane protein 2	LMP2
+TYPVLEEMF	198	206	Replication and transcription activator	BRLF1
+TYSAGIVQI	217	225	Epstein-Barr nuclear antigen 4	EBNA3B
+TYTSGEACL	199	207	DNA polymerase processivity factor BMRF1	BMRF1
+TYWQLNQNL	526	534	Major DNA-binding protein	BALF2
+VFSDGRVAC	454	462	Epstein-Barr nuclear antigen 3	EBNA3A
+VLKDAIKDL	574	582	Epstein-Barr nuclear antigen 1	EBNA1
+VLQWASLAV	863	871	Envelope glycoprotein GP350	BLLF1
+VPAPAGPIV	370	378	Epstein-Barr nuclear antigen 3	EBNA3A
+VPGSETMCY	544	552	Envelope glycoprotein B	BALF4
+VPRPRFSAL	319	327	Tegument protein BRRF2	BRRF2
+VQPPQLTQV	617	625	Epstein-Barr nuclear antigen 3	EBNA3A
+VSFIEFVGW	279	287	Epstein-Barr nuclear antigen 4	EBNA3B
+WLAKSFFEL	317	325	Envelope glycoprotein H	BXLF2
+YLLEMLWRL	125	133	Latent membrane protein 1	LMP1
+YLQQNWWTL	159	167	Latent membrane protein 1	LMP1
+YPLHEQHGM	326	334	Epstein-Barr nuclear antigen 3	EBNA3A
+YRSGIIAVV	268	276	DNA polymerase processivity factor BMRF1	BMRF1
+YVLDHLIVV	109	117	Replication and transcription activator	BRLF1
+AFLGERVTL	23	31	Secreted protein BARF1	BARF1
+FLGERVTLT	24	32	Secreted protein BARF1	BARF1
+KLGPGEEQV	50	58	Secreted protein BARF1	BARF1
+RFIAQLLLL	3	11	Secreted protein BARF1	BARF1
+TLTSYWRRV	30	38	Secreted protein BARF1	BARF1
+GVFVYGGSK	68	76	Epstein-Barr nuclear antigen 1	EBNA1
+VAVDLSLPK	185	193	Secreted protein BARF1	BARF1
+SQAPLPCVL	40	48	Lytic switch protein BZLF1	BZLF1
+LQTHIFAEV	566	574	Epstein-Barr nuclear antigen 1	EBNA1
+FTASVSTVV	25	33	Latent membrane protein 2	LMP2
+ILLARLFLY	218	226	Latent membrane protein 2	LMP2
+LIVDAVLQL	257	265	Latent membrane protein 2	LMP2
+LPVIVAPYL	6	14	Latent membrane protein 2	LMP2
+MGSLEMVPM	1	9	Latent membrane protein 2	LMP2
+RRWRRLTVC	237	245	Latent membrane protein 2	LMP2
+TVCGGIMFL	124	132	Latent membrane protein 2	LMP2
+CLGGLLTMN			Latent membrane protein 2	LMP2
+QLLQHYREV	195	203	Lytic switch protein BZLF1	BZLF1
+VMATLLPPV	520	528	Epstein-Barr nuclear antigen 4	EBNA3B
+EVFFGLSRY	240	248	Protein BMRF2	BMRF2
+TLDTKPLSV			DNA polymerase processivity factor BMRF1	BMRF1
+AQRAAGPSV	812	820	Envelope glycoprotein B	BALF4
+ATVKGMQSY	338	346	Envelope glycoprotein H	BXLF2
+CSDAFYPFY	604	612	Ribonucleoside-diphosphate reductase large subunit	BORF2
+FSSQLGLFY	15	23	Late gene expression regulator BcRF1	BcRF1
+HASHYTIPW	32	40	Envelope glycoprotein H	BXLF2
+LASAMRMLW	127	135	Epstein-Barr nuclear antigen 2	EBNA2
+MMAKSNSPF	211	219	Envelope glycoprotein B	BALF4
+RENHTEGLL	74	82	Envelope glycoprotein B	BALF4
+RPRPRTPEW	857	865	Epstein-Barr nuclear antigen 3	EBNA3A
+RQHPGLFPF	292	300	Major tegument protein	BNRF1
+RRAALSGHL	79	87	Epstein-Barr nuclear antigen 6	EBNA3C
+RRLHRLLLM	348	356	Epstein-Barr nuclear antigen 3	EBNA3A
+RRRRRRAAL	75	83	Epstein-Barr nuclear antigen 6	EBNA3C
+RRYASQTEL	179	187	Envelope glycoprotein B	BALF4
+RRYRRIYDL	135	143	Epstein-Barr nuclear antigen 6	EBNA3C
+SQAAFGLPI	795	803	Epstein-Barr nuclear antigen 3	EBNA3A
+TEMYIMYAM	131	139	Epstein-Barr nuclear antigen 3	EBNA3A
+TYLQSLASL	269	277	Triplex capsid protein 2	BDLF1
+WEMRAGREI	530	538	Epstein-Barr nuclear antigen 6	EBNA3C
+WPTPKTHPV	301	309	Epstein-Barr nuclear antigen 6	EBNA3C
+YAMAIRQAI	137	145	Epstein-Barr nuclear antigen 3	EBNA3A
+YTGAMTSKF	169	177	Envelope glycoprotein H	BXLF2
+YNLRRGIAL	663	671	Epstein-Barr nuclear antigen 1	EBNA1
+HPVLVTATL	198	206	Epstein-Barr nuclear antigen 4	EBNA3B
+MLNRYKLIY	68	76	Envelope glycoprotein H	BXLF2
+MTAASYARY	256	264	Envelope glycoprotein H	BXLF2
+QAYAAPQLF	87	95	Lytic switch protein BZLF1	BZLF1
+TAYCPLQHW	292	300	Envelope glycoprotein B	BALF4
+YDAPGWLIW	188	196	Envelope glycoprotein B	BALF4
+LLDFVRMGV			Epstein-Barr nuclear antigen 6	EBNA3C
+SLGGLLTMA			Latent membrane protein 2	LMP2
+LLIEGIFFI	151	159	Ribonucleoside-diphosphate reductase small subunit	BaRF1
+WQWEHIPPA	1281	1289	Major tegument protein	BNRF1
+AASYARYVL	258	266	Envelope glycoprotein H	BXLF2
+ASDYSQGAF	801	809	Epstein-Barr nuclear antigen 6	EBNA3C
+FFNVEIPEF	25	33	Envelope glycoprotein GP350	BLLF1
+FYPPVLQPI	819	827	Epstein-Barr nuclear antigen 4	EBNA3B
+HLDELTTTL	549	557	Replication and transcription activator	BRLF1
+KAVETPILV	260	268	Replication and transcription activator	BRLF1
+LAYARGQAM	334	342	Epstein-Barr nuclear antigen 4	EBNA3B
+RRVRRRVLV	44	52	Epstein-Barr nuclear antigen leader protein	EBNALP
+RSDEYVAYY	220	228	Portal protein	BBRF1
+RYFTVAFLF	95	103	Protein LF2	LF2
+STAPTGSWF	67	75	Lytic switch protein BZLF1	BZLF1
+SYGCPTNPF	236	244	Protein BDLF2	BDLF2
+TVFYNIPPM	280	288	Epstein-Barr nuclear antigen 2	EBNA2
+TYLSSSLFL	571	579	Envelope glycoprotein H	BXLF2
+VTDEGTSSF	318	326	Envelope glycoprotein B	BALF4
+VTNRHEEKF	117	125	Envelope glycoprotein B	BALF4
+VYTNAIQYV	58	66	Major capsid protein	BcLF1
+YAAPQLFPV	89	97	Lytic switch protein BZLF1	BZLF1
+YARYVLQKL	261	269	Envelope glycoprotein H	BXLF2
+YGLERLAAM	346	354	Envelope glycoprotein H	BXLF2
+YRTATLRTL	64	72	Epstein-Barr nuclear antigen 6	EBNA3C
+YSQGAFTPL	804	812	Epstein-Barr nuclear antigen 6	EBNA3C
+YYFQSGNEI	594	602	Envelope glycoprotein B	BALF4
+AEMQNPVYL	144	152	Envelope glycoprotein GP350	BLLF1
+ALAVLSKCY	13	21	DNA polymerase processivity factor BMRF1	BMRF1
+ALMPYMPPA	144	152	DNA polymerase processivity factor BMRF1	BMRF1
+ALRLATVGY	375	383	Envelope glycoprotein H	BXLF2
+ALYEASTTY	564	572	Envelope glycoprotein H	BXLF2
+AQPAPQAPY	619	627	Epstein-Barr nuclear antigen 6	EBNA3C
+ASDDYDRLY	548	556	Capsid vertex component 2	BVRF1
+ATSVLLSAY	396	404	Envelope glycoprotein H	BXLF2
+AVSFRNLAY	83	91	DNA polymerase processivity factor BMRF1	BMRF1
+CELSSHGDL	51	59	Envelope glycoprotein B	BALF4
+CQATSQYYF	588	596	Envelope glycoprotein B	BALF4
+DSIMLTATF	82	90	Epstein-Barr nuclear antigen 6	EBNA3C
+DTRAIDQFF	116	124	Epstein-Barr nuclear antigen 3	EBNA3A
+EEAPAAVSF	78	86	DNA polymerase processivity factor BMRF1	BMRF1
+EFVKLTMEY	124	132	DNA polymerase processivity factor BMRF1	BMRF1
+EPRVQLVPL	210	218	BARF0 protein (Fragment)	BARF0
+ESDMEVFDY	149	157	Ribonucleoside-diphosphate reductase large subunit	BORF2
+ETATSLAHV	589	597	Major capsid protein	BcLF1
+ETDQMDTIY	131	139	Envelope glycoprotein B	BALF4
+EVCQATSQY	586	594	Envelope glycoprotein B	BALF4
+EVVQFMNSM	573	581	Major DNA-binding protein	BALF2
+FARERRLAL	410	418	Tripartite terminase subunit 1	BALF3
+FARTLLAAL	208	216	Tegument protein BRRF2	BRRF2
+FLQRTDLSY	282	290	Epstein-Barr nuclear antigen 3	EBNA3A
+FLSPVIMNK	578	586	Envelope glycoprotein H	BXLF2
+FPALRDAIL	1110	1118	Major tegument protein	BNRF1
+FQAQNIAGL	666	674	Envelope glycoprotein B	BALF4
+GEDPGFFNV	20	28	Envelope glycoprotein GP350	BLLF1
+GEGPGINPI	781	789	Envelope glycoprotein B	BALF4
+GLQGIYVLV	99	107	Latent membrane protein 2	LMP2
+GQTVEMSPF	227	235	Envelope glycoprotein B	BALF4
+GTHITNGGY	74	82	Glycoprotein BILF2	BILF2
+GTYKRVTEK	180	188	Envelope glycoprotein H	BXLF2
+HVIQNAFRK	217	225	Epstein-Barr nuclear antigen 6	EBNA3C
+HVLSLVFGK	192	200	Envelope glycoprotein H	BXLF2
+HYANFHNYF	234	242	Envelope glycoprotein H	BXLF2
+IELDGIATL	614	622	Envelope glycoprotein B	BALF4
+IENIDFASL	633	641	Envelope glycoprotein B	BALF4
+IPLINVTFI	545	553	Envelope glycoprotein H	BXLF2
+IVAPYLFWL	9	17	Latent membrane protein 2	LMP2
+IVMRYVLDH	105	113	Replication and transcription activator	BRLF1
+KPWLRAHPV	311	319	Epstein-Barr nuclear antigen 4	EBNA3B
+KQRKPGGPW	363	371	Epstein-Barr nuclear antigen 2	EBNA2
+KTIGNFKPY	188	196	Epstein-Barr nuclear antigen 6	EBNA3C
+KTTWVHWAL	204	212	Glycoprotein BILF2	BILF2
+LERPLAVQL	369	377	DNA polymerase processivity factor BMRF1	BMRF1
+LFQPLHTVM	409	417	Envelope glycoprotein H	BXLF2
+LIGFALFGV	342	350	Latent membrane protein 2	LMP2
+LLAAVASSY	44	52	Latent membrane protein 2	LMP2
+LLASAQPLH	198	206	BARF0 protein (Fragment)	BARF0
+LPTPMQLAL	750	758	Epstein-Barr nuclear antigen 4	EBNA3B
+LQALSNLIL	4	12	Epstein-Barr nuclear antigen 6	EBNA3C
+LQSSSYPGY	664	672	Epstein-Barr nuclear antigen 6	EBNA3C
+LSAERYTLF	248	256	Epstein-Barr nuclear antigen 4	EBNA3B
+LSVIPSNPY	28	36	Epstein-Barr nuclear antigen 2	EBNA2
+LTEAQDQFY	43	51	Envelope glycoprotein N	BLRF1
+LTMVAGAVW	312	320	Latent membrane protein 2	LMP2
+LTQAAGQAF	480	488	Epstein-Barr nuclear antigen 3	EBNA3A
+LVSSGNTLY	259	267	Epstein-Barr nuclear antigen 4	EBNA3B
+LVSSSAPSW	749	757	Epstein-Barr nuclear antigen 6	EBNA3C
+LYEASTTYL	565	573	Envelope glycoprotein H	BXLF2
+LYSFALMLI	55	63	Latent membrane protein 1	LMP1
+MEQRVMATL	516	524	Epstein-Barr nuclear antigen 4	EBNA3B
+NEQMIGQVL	158	166	DNA polymerase processivity factor BMRF1	BMRF1
+NESVSRIEL	45	53	Glycoprotein BILF2	BILF2
+NPQGERRAF	268	276	Envelope glycoprotein B	BALF4
+NVTEDLASM	60	68	Envelope glycoprotein H	BXLF2
+QEPGPVGPL	461	469	Epstein-Barr nuclear antigen 4	EBNA3B
+QEQLSDTPL	37	45	Epstein-Barr nuclear antigen 2	EBNA2
+QQMFPGAPF	602	610	Epstein-Barr nuclear antigen 3	EBNA3A
+QTVEMSPFY	228	236	Envelope glycoprotein B	BALF4
+QVVEHLNRM	171	179	Replication and transcription activator	BRLF1
+REAGMAATL	294	302	BARF0 protein (Fragment)	BARF0
+REGGGAVRL	229	237	BARF0 protein (Fragment)	BARF0
+RESIVCYFM	555	563	Epstein-Barr nuclear antigen 1	EBNA1
+RLASSLYVY	471	479	Tripartite terminase subunit 3	BGRF1/BDRF1
+RLATVGYPK	377	385	Envelope glycoprotein H	BXLF2
+RLHRLLLMR	349	357	Epstein-Barr nuclear antigen 3	EBNA3A
+RPAPPKIAM	518	526	Epstein-Barr nuclear antigen 3	EBNA3A
+RPRIMAPPV	500	508	Epstein-Barr nuclear antigen 6	EBNA3C
+SEPCEALDL	815	823	Epstein-Barr nuclear antigen 3	EBNA3A
+SIVADMVTY	321	329	Late gene expression regulator BGLF3	BGLF3
+SMNPVCLPV	119	127	Latent membrane protein 2	LMP2
+SQISNTEMY	126	134	Epstein-Barr nuclear antigen 3	EBNA3A
+SQQPVQMLY	760	768	Envelope glycoprotein B	BALF4
+SSYAAAQRK	50	58	Latent membrane protein 2	LMP2
+SYQALAFDI	289	297	DNA polymerase catalytic subunit	BALF5
+TEDNVPPWL	90	98	Epstein-Barr nuclear antigen 6	EBNA3C
+TMHQDVATF	962	970	Major capsid protein	BcLF1
+TSKFLMGTY	174	182	Envelope glycoprotein H	BXLF2
+TTHKVIFSK	415	423	Envelope glycoprotein GP350	BLLF1
+TVMEIAGLY	666	674	Envelope glycoprotein H	BXLF2
+TVMSSIYGK	504	512	Envelope glycoprotein B	BALF4
+VASGVHCNY	124	132	Glycoprotein BILF2	BILF2
+VQTAAAVVF	122	130	Lytic switch protein BZLF1	BZLF1
+VSGFISFFK	722	730	Envelope glycoprotein B	BALF4
+VTFSAGTFK	210	218	Epstein-Barr nuclear antigen 3	EBNA3A
+VTTQRQSVY	490	498	Epstein-Barr nuclear antigen leader protein	EBNALP
+WAQIGHIPY	666	674	Epstein-Barr nuclear antigen 4	EBNA3B
+WQRRYRRIY	133	141	Epstein-Barr nuclear antigen 6	EBNA3C
+YEEAGRGSM	112	120	Latent membrane protein 2	LMP2
+YEERAHVVL	674	682	Envelope glycoprotein H	BXLF2
+YNYSLTLEW	82	90	Glycoprotein BILF2	BILF2
+YQAYAAPQL	86	94	Lytic switch protein BZLF1	BZLF1
+YQAYSSWMY	174	182	Epstein-Barr nuclear antigen 3	EBNA3A
+YQCYNAVKM	139	147	Envelope glycoprotein B	BALF4
+YQEPPAHGL	656	664	Epstein-Barr nuclear antigen 6	EBNA3C
+YQVPFVQAF	18	26	Lytic switch protein BZLF1	BZLF1
+ETFTETWNR	63	71	Apoptosis regulator BHRF1	BHRF1
+RPTELQPTP	234	242	Epstein-Barr nuclear antigen 2	EBNA2
+SRVHGNGTL	17	25	Apoptosis regulator BHRF1	BHRF1
+TSSPSMPEL	377	385	Epstein-Barr nuclear antigen 2	EBNA2
+LLDFVRFMG	284	292	Epstein-Barr nuclear antigen 6	EBNA3C
+NGALAINTF	214	222	Epstein-Barr nuclear antigen 6	EBNA3C
+QNGALAINT	213	221	Epstein-Barr nuclear antigen 6	EBNA3C
+SCSSCPLSK	209	217	Latent membrane protein 2	LMP2
+SSCSSCPLS	208	216	Latent membrane protein 2	LMP2
+FLLAMTSLR	489	497	Late gene expression regulator BcRF1	BcRF1
+KIVTNILIY	101	109	Envelope glycoprotein B	BALF4
+KLLRYASAK	1982	1990	Large tegument protein deneddylase	BPLF1
+QVATEGLAK	540	548	Tripartite terminase subunit 1	BALF3
+TLVDVRAIK	237	245	Ribonucleoside-diphosphate reductase small subunit	BaRF1
+VTLAHAGYY	105	113	Glycoprotein BILF2	BILF2
+LPPHDITPY	98	106	Epstein-Barr nuclear antigen 6	EBNA3C
+LLYDSPATL	157	165	Triplex capsid protein 1	BORF1
+RRPNHMNVL	492	500	Major capsid protein	BcLF1
+SMFIGTPNV	1066	1074	Major capsid protein	BcLF1
+QQNWWTLLV	161	169	Latent membrane protein 1	LMP1
+LIVAAIVFI			Latent membrane protein 2	LMP2
+HYKEIPRLF	472	480	DNA polymerase catalytic subunit	BALF5
+IYGDTDSLF	752	760	DNA polymerase catalytic subunit	BALF5
+SESGQFHAF	293	301	Replication and transcription activator	BRLF1
+VFGQQAYFY	144	152	DNA polymerase catalytic subunit	BALF5
+WQLLAFFLA	138	146	Latent membrane protein 1	LMP1

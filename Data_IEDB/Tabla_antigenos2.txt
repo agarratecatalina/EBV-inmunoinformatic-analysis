@@ -1,0 +1,41 @@
+Uniprot code	Antigen Name	Gene	Epitopes	Assays	References
+mRNA export factor ICP27 homolog (UniProt:Q04360)	mRNA export factor ICP27 homolog	BSLF2/BMLF1	5	277	126
+Epstein-Barr nuclear antigen 3 (UniProt:P12977)	Epstein-Barr nuclear antigen 3	EBNA3A	31	449	112
+Epstein-Barr nuclear antigen 2 (UniProt:P12978)	Epstein-Barr nuclear antigen 2	EBNA2	9	18	12
+Ribonucleoside-diphosphate reductase small subunit (UniProt:P0CAP6)	Ribonucleoside-diphosphate reductase small subunit	BaRF1	2	12	4
+Protein LF2 (UniProt:P0C725)	Protein LF2	LF2	1	2	2
+Replication and transcription activator (UniProt:P03209)	Replication and transcription activator	BRLF1	19	136	58
+Epstein-Barr nuclear antigen 4 (UniProt:P03203)	Epstein-Barr nuclear antigen 4	EBNA3B	18	79	36
+Epstein-Barr nuclear antigen 6 (UniProt:P03204)	Epstein-Barr nuclear antigen 6	EBNA3C	33	160	41
+Glycoprotein BILF2 (UniProt:P03218)	Glycoprotein BILF2	BILF2	7	21	8
+Tripartite terminase subunit 3 (UniProt:P03219)	Tripartite terminase subunit 3	BGRF1/BDRF1	1	1	1
+Tegument protein BRRF2 (UniProt:P03210)	Tegument protein BRRF2	BRRF2	2	6	3
+Epstein-Barr nuclear antigen 1 (UniProt:P03211)	Epstein-Barr nuclear antigen 1	EBNA1	11	33	16
+Portal protein (UniProt:P03213)	Portal protein	BBRF1	1	2	2
+Major DNA-binding protein (UniProt:P03227)	Major DNA-binding protein	BALF2	10	15	6
+Protein BDLF2 (UniProt:P03225)	Protein BDLF2	BDLF2	1	1	1
+Major capsid protein (UniProt:P03226)	Major capsid protein	BcLF1	5	9	5
+Capsid vertex component 2 (UniProt:P03233)	Capsid vertex component 2	BVRF1	1	1	1
+Latent membrane protein 1 (UniProt:P03230)	Latent membrane protein 1	LMP1	10	94	35
+Envelope glycoprotein H (UniProt:P03231)	Envelope glycoprotein H	BXLF2	28	61	16
+Envelope glycoprotein B (UniProt:P03188)	Envelope glycoprotein B	BALF4	29	82	25
+Large tegument protein deneddylase (UniProt:P03186)	Large tegument protein deneddylase	BPLF1	1	5	2
+Triplex capsid protein 1 (UniProt:P03187)	Triplex capsid protein 1	BORF1	1	1	1
+Viral interleukin-10 homolog (UniProt:P03180)	Viral interleukin-10 homolog	BCRF1	1	13	2
+Apoptosis regulator BHRF1 (UniProt:P03182)	Apoptosis regulator BHRF1	BHRF1	2	7	2
+DNA polymerase processivity factor BMRF1 (UniProt:P03191)	DNA polymerase processivity factor BMRF1	BMRF1	12	41	17
+Protein BMRF2 (UniProt:P03192)	Protein BMRF2	BMRF2	1	7	2
+Ribonucleoside-diphosphate reductase large subunit (UniProt:P03190)	Ribonucleoside-diphosphate reductase large subunit	BORF2	2	6	2
+Envelope glycoprotein N (UniProt:P03196)	Envelope glycoprotein N	BLRF1	1	1	1
+Major tegument protein (UniProt:P03179)	Major tegument protein	BNRF1	3	17	9
+Epstein-Barr nuclear antigen leader protein (UniProt:Q8AZK7)	Epstein-Barr nuclear antigen leader protein	EBNALP	3	6	4
+BARF0 protein (Fragment) (UniProt:Q8AZJ4)	BARF0 protein (Fragment)	BARF0	5	11	7
+Late gene expression regulator BcRF1 (UniProt:P25215)	Late gene expression regulator BcRF1	BcRF1	2	10	6
+Triplex capsid protein 2 (UniProt:P25214)	Triplex capsid protein 2	BDLF1	1	8	3
+Tripartite terminase subunit 1 (UniProt:P25939)	Tripartite terminase subunit 1	BALF3	2	8	4
+Latent membrane protein 2 (UniProt:P13285)	Latent membrane protein 2	LMP2	36	457	124
+DNA polymerase catalytic subunit (UniProt:P03198)	DNA polymerase catalytic subunit	BALF5	4	4	2
+Lytic switch protein BZLF1 (UniProt:P03206)	Lytic switch protein BZLF1	BZLF1	13	35	16
+Envelope glycoprotein GP350 (UniProt:P03200)	Envelope glycoprotein GP350	BLLF1	5	8	7
+Secreted protein BARF1 (UniProt:P03228)	Secreted protein BARF1	BARF1	6	29	3
+Late gene expression regulator BGLF3 (UniProt:P03220)	Late gene expression regulator BGLF3	BGLF3	1	2	2
